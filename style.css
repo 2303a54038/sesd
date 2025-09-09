@@ -1,0 +1,132 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #f5f6fa;
+  margin: 0;
+  padding: 0;
+}
+
+header {
+  padding: 20px;
+  background: #2980b9;
+  color: #fff;
+  text-align: center;
+  font-size: 2em;
+  letter-spacing: 2px;
+}
+
+.products {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  padding: 2em;
+  gap: 2em;
+}
+
+.product-card {
+  background: #fff;
+  border-radius: 10px;
+  box-shadow: 0 0 8px #95a5a6;
+  width: 240px;
+  text-align: center;
+  padding-bottom: 1.5em;
+  display: flex;
+  flex-direction: column;
+}
+
+.product-card img {
+  border-radius: 10px 10px 0 0;
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+}
+
+.product-card h3 {
+  margin: 1em 0 0 0;
+  font-size: 1.25em;
+}
+
+.product-card p {
+  margin: 1em 0 0.5em 0;
+  font-size: 0.95em;
+  color: #666;
+}
+
+.product-card .price {
+  font-weight: bold;
+  color: #16a085;
+  margin: 0.5em 0 1em 0;
+}
+
+.product-card button {
+  margin-top: auto;
+  background: #27ae60;
+  color: #fff;
+  border: none;
+  outline: none;
+  padding: 0.8em 1.4em;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 1em;
+  transition: background 0.2s;
+}
+
+.product-card button:hover {
+  background: #218c51;
+}
+
+.cart-section {
+  max-width: 680px;
+  margin: 2em auto;
+  background: #fff;
+  box-shadow: 0 0 8px #95a5a6;
+  border-radius: 10px;
+  padding: 2em;
+}
+
+.cart-section h2 {
+  margin-top: 0;
+}
+
+.cart-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: 1em;
+}
+
+.cart-table th, .cart-table td {
+  padding: 0.5em 1em;
+  text-align: left;
+  border-bottom: 1px solid #ecf0f1;
+}
+
+.checkout-btn {
+  background: #e67e22;
+  color: #fff;
+  border: none;
+  outline: none;
+  padding: 0.75em 2em;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 1.1em;
+  float: right;
+  transition: background 0.2s;
+}
+
+.checkout-btn:hover {
+  background: #ba740b;
+}
+
+.shipping-details {
+  margin-top: 2em;
+  background: #dff9fb;
+  padding: 1.5em;
+  border-radius: 10px;
+}
+
+.service-img {
+  width: 40px;
+  height: 40px;
+  vertical-align: middle;
+  margin-right: 12px;
+  border-radius: 5px;
+}
